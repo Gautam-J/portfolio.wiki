@@ -1,1 +1,0 @@
-* Wrap technology icons with anchor tags and provide title, so that when cursor hover, title shows.
